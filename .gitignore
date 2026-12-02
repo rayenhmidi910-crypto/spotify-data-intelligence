@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+/data/raw/
+/data/processed/
+/data/quarantine/
+/reports/data_quality/
+/reports/data_dictionary/
+/reports/cleaning_logs/
+
+/spotify_data_intelligence.html
